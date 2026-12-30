@@ -1,0 +1,174 @@
+.logo {
+  position: fixed;
+  z-index: 1000;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+  padding: 0 28px;
+  background: linear-gradient(110deg, #193b91 0%, #3158d5 58%, #2b9cbb 100%);
+  box-shadow: 0 6px 24px rgba(27, 55, 112, 0.16);
+}
+
+.logo img {
+  display: block;
+  width: min(190px, 42vw);
+  max-height: 52px;
+  object-fit: contain;
+}
+
+.access select {
+  min-height: 40px;
+  max-width: min(220px, 48vw);
+  padding: 0 34px 0 12px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 10px;
+  color: #fff;
+  background-color: rgba(15, 35, 83, 0.25);
+  cursor: pointer;
+}
+
+.access select option {
+  color: #17243b;
+  background: #fff;
+}
+
+body > #root nav {
+  position: fixed;
+  z-index: 999;
+  top: 76px;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  width: 76px;
+  justify-content: center;
+  overflow: auto;
+  background: #193b91;
+  scrollbar-width: none;
+}
+
+body > #root nav::-webkit-scrollbar {
+  display: none;
+}
+
+body > #root nav ul {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 16px 8px;
+  list-style: none;
+}
+
+body > #root nav li {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
+body > #root nav li a {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border-radius: 14px;
+  color: #dce7ff;
+  text-decoration: none;
+  transition: color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+body > #root nav li a i {
+  font-size: 22px;
+}
+
+body > #root nav li a:hover,
+body > #root nav li a.active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.17);
+}
+
+body > #root nav li a:hover {
+  transform: translateY(-1px);
+}
+
+.app-content {
+  min-height: 100vh;
+  margin-left: 76px;
+  padding: 100px 28px 36px;
+}
+
+@media (max-width: 768px) {
+  .logo {
+    height: 68px;
+    padding: 0 16px;
+  }
+
+  .logo img {
+    width: min(168px, 44vw);
+    max-height: 46px;
+  }
+
+  .access select {
+    min-height: 38px;
+    font-size: 13px;
+  }
+
+  body > #root nav {
+    inset: auto 0 0;
+    width: 100%;
+    height: 66px;
+    justify-content: center;
+    overflow: hidden;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  body > #root nav ul {
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 0;
+    padding: 5px 8px;
+  }
+
+  body > #root nav li {
+    width: auto;
+    flex: 1;
+  }
+
+  body > #root nav li a {
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+  }
+
+  body > #root nav li a i {
+    font-size: 21px;
+  }
+
+  .app-content {
+    margin-left: 0;
+    padding: 88px 18px calc(88px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (max-width: 420px) {
+  .logo {
+    padding: 0 12px;
+  }
+
+  .logo img {
+    width: min(142px, 40vw);
+  }
+
+  .access select {
+    max-width: 45vw;
+    padding-right: 22px;
+  }
+
+  .app-content {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+}

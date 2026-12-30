@@ -1,0 +1,126 @@
+:root {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #17243b;
+  background: #f4f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-brand: #3158d5;
+  --color-brand-dark: #2444b2;
+  --color-ink: #17243b;
+  --color-muted: #68758a;
+  --color-border: #e2e8f0;
+  --color-surface: #ffffff;
+  --color-page: #f4f7fb;
+  --shadow-card: 0 12px 32px rgba(30, 48, 82, 0.07);
+  --radius-card: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--color-page);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--color-ink);
+  background: var(--color-page);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.password-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.storage-error {
+  width: min(900px, 100%);
+  margin: 18px auto;
+  padding: 12px 16px;
+  border: 1px solid #efb8bd;
+  border-radius: 9px;
+  color: #962e39;
+  background: #fff2f3;
+}
+
+.password-field input {
+  padding-right: 48px !important;
+}
+
+.password-visibility-button {
+  position: absolute;
+  right: 6px;
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 0;
+  border-radius: 7px;
+  color: #53627a;
+  background: transparent;
+  cursor: pointer;
+}
+
+.password-visibility-button:hover {
+  color: var(--color-brand);
+  background: #edf2ff;
+}
+
+.uploader-form .password-visibility-button,
+.editor-form .password-visibility-button,
+.adminadd-form .password-visibility-button {
+  min-height: 36px;
+  align-self: auto;
+  border: 0;
+  color: #53627a;
+  background: transparent;
+}
+
+.uploader-form .password-visibility-button:hover,
+.editor-form .password-visibility-button:hover,
+.adminadd-form .password-visibility-button:hover {
+  color: var(--color-brand);
+  background: #edf2ff;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgba(49, 88, 213, 0.3);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
